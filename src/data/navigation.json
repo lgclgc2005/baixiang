@@ -1,0 +1,26 @@
+{
+  "desktopNav": [
+    { "label": "首页", "path": "/", "showInDesktopHeader": true },
+    { "label": "产品探索", "path": "/products", "showInDesktopHeader": true },
+    { "label": "中国面文化", "path": "/culture", "showInDesktopHeader": true },
+    { "label": "风味探索", "path": "/discover", "showInDesktopHeader": true },
+    { "label": "品牌故事", "path": "/about", "showInDesktopHeader": true }
+  ],
+  "fullNav": [
+    { "label": "首页", "path": "/" },
+    { "label": "产品探索", "path": "/products" },
+    { "label": "中国面文化", "path": "/culture" },
+    { "label": "风味探索", "path": "/discover" },
+    { "label": "原料与工艺", "path": "/craft" },
+    { "label": "品牌故事", "path": "/about" },
+    { "label": "集团实力", "path": "/group" },
+    { "label": "品牌动态", "path": "/news" }
+  ],
+  "mobileTabNav": [
+    { "label": "首页", "path": "/" },
+    { "label": "产品", "path": "/products" },
+    { "label": "风味", "path": "/discover" },
+    { "label": "文化", "path": "/culture" },
+    { "label": "动态", "path": "/news" }
+  ]
+}

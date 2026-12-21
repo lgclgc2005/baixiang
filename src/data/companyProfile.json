@@ -1,0 +1,70 @@
+{
+  "site": {
+    "brandName": "白象食品",
+    "brandEnglish": "BAIXIANG FOOD",
+    "slogan": "一碗中国面，让世界爱上中国味。",
+    "englishSlogan": "A TASTE OF CHINA.",
+    "contactEmail": "待官方配置（例如 contact@example.com）",
+    "businessEmail": "待官方配置（商务合作专用邮箱）",
+    "serviceHotline": "待官方配置（客服热线）",
+    "headquarters": "待官方配置（企业总部地址）",
+    "icpRecord": "ICP备案号待官方配置",
+    "copyrightText": "© 白象食品股份有限公司 · 网站改版演示工程（部分配置信息与素材待官方接入）"
+  },
+  "capabilities": [
+    {
+      "index": "01",
+      "title": "产业布局",
+      "englishTitle": "Industrial Footprint",
+      "description": "围绕核心粮产区与消费市场进行现代食品制造布局，持续完善供应链协同效率与稳定供给能力。",
+      "image": "/src/assets/images/modern_food_facility_1797841459600.jpg",
+      "imageAlt": "现代食品园区与整洁厂区环境"
+    },
+    {
+      "index": "02",
+      "title": "产品体系",
+      "englishTitle": "Product Portfolio",
+      "description": "形成以汤好喝、大辣娇、大骨面、走街串巷等为核心的多元风味矩阵，满足不同年龄与地域消费者的日常用餐偏好。",
+      "image": "/src/assets/images/regional_noodles_feast_1797841458805.jpg",
+      "imageAlt": "多元风味中式面食组合"
+    },
+    {
+      "index": "03",
+      "title": "制造与品控",
+      "englishTitle": "Manufacturing & Quality",
+      "description": "坚持洁净规范的现代食品制造标准，将传统饮食经验转化为稳定可控、安心可信的产品品质。",
+      "image": "/src/assets/images/wheat_craft_hands_1797841460202.jpg",
+      "imageAlt": "原料筛选与面粉质地把控"
+    },
+    {
+      "index": "04",
+      "title": "品牌与研发",
+      "englishTitle": "R&D & Brand Vision",
+      "description": "围绕中国面食文化持续推进味型研发与体验升级，让经典味道与当代生活方式自然相连。",
+      "image": "/src/assets/images/hero_soup_noodles_1797841457481.jpg",
+      "imageAlt": "现代美学呈现的中国汤面"
+    }
+  ],
+  "metrics": [
+    {
+      "value": "[待核实]",
+      "label": "现代生产基地",
+      "note": "数量待对接官方最新年报或公示数据后填写"
+    },
+    {
+      "value": "4 大",
+      "label": "核心展示系列",
+      "note": "汤好喝 / 大辣娇 / 大骨面 / 走街串巷"
+    },
+    {
+      "value": "[待核实]",
+      "label": "年度营收与份额",
+      "note": "严禁编造商业数据，预留官方数据配置字段"
+    },
+    {
+      "value": "[待核实]",
+      "label": "资质与认证体系",
+      "note": "请在核验官方证书编号后统一配置展示"
+    }
+  ]
+}

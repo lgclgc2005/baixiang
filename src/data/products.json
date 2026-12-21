@@ -1,0 +1,242 @@
+{
+  "series": [
+    {
+      "id": "tanghaohao",
+      "name": "汤好喝",
+      "subtitle": "高汤系列",
+      "englishName": "Rich Broth Noodles",
+      "tagline": "慢火精熬高汤，温润醇厚每一口",
+      "description": "围绕中式家常熬汤饮食习惯打造，注重汤底鲜香层次与自然温润口感，适合偏好喝汤的日常用餐场景。",
+      "coverImage": "/src/assets/images/hero_soup_noodles_1797841457481.jpg",
+      "coverAlt": "汤好喝系列概念成品图：金黄醇厚高汤面",
+      "accentLabel": "浓郁汤鲜"
+    },
+    {
+      "id": "dalajiao",
+      "name": "大辣娇",
+      "subtitle": "辣味系列",
+      "englishName": "Spicy Chili Series",
+      "tagline": "酣畅热辣风味，唤醒味蕾层次",
+      "description": "面向喜爱辛香热辣风味的消费者，融合辣椒与香辛料的复合香气，呈现爽快过瘾的中国辣味面食体验。",
+      "coverImage": "/src/assets/images/spicy_chili_noodles_1797841459536.jpg",
+      "coverAlt": "大辣娇系列概念成品图：红亮麻辣鲜香面",
+      "accentLabel": "酣畅辣味"
+    },
+    {
+      "id": "dagumian",
+      "name": "大骨面",
+      "subtitle": "经典骨汤",
+      "englishName": "Bone Broth Noodles",
+      "tagline": "经典骨汤底蕴，陪你日常一餐",
+      "description": "白象经典代表系列之一，延续中式骨汤慢炖传统，追求汤色醇厚、滋味圆润与经典耐吃的面体口感。",
+      "coverImage": "/src/assets/images/bone_broth_noodles_1797841458191.jpg",
+      "coverAlt": "大骨面系列概念成品图：醇白骨汤面",
+      "accentLabel": "经典骨汤"
+    },
+    {
+      "id": "zoujiechuanxiang",
+      "name": "走街串巷",
+      "subtitle": "地域风味",
+      "englishName": "Local Heritage Flavors",
+      "tagline": "寻味大江南北，重温市井面香",
+      "description": "以中国各地特色面食为灵感来源，将地域风味转化为易于享用的日常一碗面，感受丰富多元的中国面文化。",
+      "coverImage": "/src/assets/images/regional_noodles_feast_1797841458805.jpg",
+      "coverAlt": "走街串巷系列概念成品图：多元地域风味面食",
+      "accentLabel": "地方特色"
+    }
+  ],
+  "products": [
+    {
+      "productId": "tanghaohao-laomuji",
+      "productName": "汤好喝 · 招牌老母鸡汤面",
+      "series": "汤好喝",
+      "seriesId": "tanghaohao",
+      "category": "汤面",
+      "description": "以中式老母鸡汤饮食传统为灵感，汤底醇厚鲜香，面条爽滑筋道，呈现舒心温润的一碗家常汤面。",
+      "packagingImage": null,
+      "packagingNote": "官方授权包装素材待接入（遵循品牌规范，不使用AI重绘包装）",
+      "foodImage": "/src/assets/images/hero_soup_noodles_1797841457481.jpg",
+      "foodImageAlt": "汤好喝招牌老母鸡汤面风味意象图",
+      "flavorTags": ["浓郁汤鲜", "清润鲜香", "家常温润"],
+      "textureTags": ["筋道爽滑", "清爽不腻"],
+      "sceneTags": ["日常一餐", "工作间隙"],
+      "highlightReason": "汤感鲜香温润，不腻口且余韵悠长，非常适合作为日常舒心的一餐。",
+      "productDetail": {
+        "brothNote": "主打中式慢熬鸡汤风味方向，鲜香层次清晰。",
+        "noodleNote": "面体柔韧筋道，能够较好地挂住汤汁。",
+        "servingSuggestion": "可依个人喜好加入烫青菜、溏心蛋或少许香葱提味。",
+        "specStatus": "具体净含量、配料表与营养成分信息请以官方实物包装为准"
+      },
+      "available": true,
+      "officialUrl": "#official-channel-placeholder"
+    },
+    {
+      "productId": "tanghaohao-niutonggu",
+      "productName": "汤好喝 · 牛肉原汤面方向款",
+      "series": "汤好喝",
+      "seriesId": "tanghaohao",
+      "category": "汤面",
+      "description": "偏向浓郁醇香的汤面风味体验，汤底厚重适口，适合喜欢深邃肉汤香气的食客。",
+      "packagingImage": null,
+      "packagingNote": "官方授权包装素材待接入（请在数据文件中替换为官方真实包装图URL）",
+      "foodImage": "/src/assets/images/regional_noodles_feast_1797841458805.jpg",
+      "foodImageAlt": "牛肉原汤风味面食意象图",
+      "flavorTags": ["浓郁汤鲜", "经典骨汤", "醇厚肉香"],
+      "textureTags": ["浓郁入味", "筋道爽滑"],
+      "sceneTags": ["日常一餐", "夜宵时刻"],
+      "highlightReason": "风味厚重暖身，在晚餐或夜宵时分都能带来踏实的满足感。",
+      "productDetail": {
+        "brothNote": "侧重原汤醇厚感，香气沉稳饱满。",
+        "noodleNote": "筋道有嚼感，与浓郁汤底相得益彰。",
+        "servingSuggestion": "推荐搭配香菜与少许白胡椒粉，风味更显立体。",
+        "specStatus": "具体规格、价格与销售状态以官方渠道公布为准"
+      },
+      "available": true,
+      "officialUrl": "#official-channel-placeholder"
+    },
+    {
+      "productId": "dalajiao-huola",
+      "productName": "大辣娇 · 酣畅香辣风味面",
+      "series": "大辣娇",
+      "seriesId": "dalajiao",
+      "category": "辣味",
+      "description": "红油明亮、辛香扑鼻，追求辣而不燥、香辣有层次的味觉冲击，释放畅快情绪。",
+      "packagingImage": null,
+      "packagingNote": "官方授权包装素材待接入（遵循品牌规范，不使用AI重绘包装）",
+      "foodImage": "/src/assets/images/spicy_chili_noodles_1797841459536.jpg",
+      "foodImageAlt": "大辣娇酣畅香辣风味面意象图",
+      "flavorTags": ["酣畅辣味", "麻辣鲜香", "红油香浓"],
+      "textureTags": ["浓郁入味", "丰富配料"],
+      "sceneTags": ["夜宵时刻", "想吃点特别的"],
+      "highlightReason": "红油香气与辛辣层次鲜明，适合想唤醒味蕾或解馋的夜晚。",
+      "productDetail": {
+        "brothNote": "融合红油香气与复合辛香料风味，热辣酣畅。",
+        "noodleNote": "充分吸附辣油与汤汁，入口香辣带劲。",
+        "servingSuggestion": "可搭配冰爽饮品或脆嫩青菜，平衡热辣口感。",
+        "specStatus": "具体辣度、规格与营养数据请以官方实物包装为准"
+      },
+      "available": true,
+      "officialUrl": "#official-channel-placeholder"
+    },
+    {
+      "productId": "dalajiao-sichuan-ma",
+      "productName": "大辣娇 · 川味麻辣鲜香拌面",
+      "series": "大辣娇",
+      "seriesId": "dalajiao",
+      "category": "拌面",
+      "description": "致敬巴蜀市井拌面风格，强调麻辣交织、干香挂汁的浓郁口感，每一口都充满张力。",
+      "packagingImage": null,
+      "packagingNote": "官方授权包装素材待接入（遵循品牌规范，不使用AI重绘包装）",
+      "foodImage": "/src/assets/images/spicy_chili_noodles_1797841459536.jpg",
+      "foodImageAlt": "川味麻辣鲜香拌面意象图",
+      "flavorTags": ["酣畅辣味", "地方特色", "麻辣干香"],
+      "textureTags": ["浓郁入味", "筋道爽滑"],
+      "sceneTags": ["工作间隙", "想吃点特别的", "夜宵时刻"],
+      "highlightReason": "拌面吃法干香利落，麻与辣层层递进，适合想换个口味的时候。",
+      "productDetail": {
+        "brothNote": "干拌酱料突出花椒麻香与辣椒醇香。",
+        "noodleNote": "沥水后拌匀，面条弹性十足、裹汁均匀。",
+        "servingSuggestion": "可撒入熟白芝麻、碎花生或黄瓜丝增添爽脆口感。",
+        "specStatus": "具体配料与规格信息请以官方实物包装为准"
+      },
+      "available": true,
+      "officialUrl": "#official-channel-placeholder"
+    },
+    {
+      "productId": "dagumian-yuanwei",
+      "productName": "大骨面 · 经典原汁猪骨面",
+      "series": "大骨面",
+      "seriesId": "dagumian",
+      "category": "经典风味",
+      "description": "承载多年品牌记忆的经典系列，以圆润醇厚的骨汤风味为核心，带来稳稳的日常好滋味。",
+      "packagingImage": null,
+      "packagingNote": "官方授权包装素材待接入（遵循品牌规范，不使用AI重绘包装）",
+      "foodImage": "/src/assets/images/bone_broth_noodles_1797841458191.jpg",
+      "foodImageAlt": "大骨面经典原汁猪骨面意象图",
+      "flavorTags": ["经典骨汤", "浓郁汤鲜", "醇厚圆润"],
+      "textureTags": ["筋道爽滑", "清爽不腻"],
+      "sceneTags": ["日常一餐", "工作间隙"],
+      "highlightReason": "经典耐吃的骨汤风味，柔和适口，是不挑时刻的安心选择。",
+      "productDetail": {
+        "brothNote": "呈现经典白汤骨香底色，温润不刺激。",
+        "noodleNote": "口感顺滑柔和，与清醇骨汤自然相融。",
+        "servingSuggestion": "适合搭配卤蛋、青菜与木耳丝，营养视觉更丰盛。",
+        "specStatus": "具体规格、价格与配料详情请以官方实物包装为准"
+      },
+      "available": true,
+      "officialUrl": "#official-channel-placeholder"
+    },
+    {
+      "productId": "dagumian-hongshao",
+      "productName": "大骨面 · 经典红烧风味骨汤面",
+      "series": "大骨面",
+      "seriesId": "dagumian",
+      "category": "经典风味",
+      "description": "将中式红烧酱香与骨汤醇厚相结合，色泽诱人、咸鲜平衡，是广受大众喜爱的经典搭配。",
+      "packagingImage": null,
+      "packagingNote": "官方授权包装素材待接入（遵循品牌规范，不使用AI重绘包装）",
+      "foodImage": "/src/assets/images/hero_soup_noodles_1797841457481.jpg",
+      "foodImageAlt": "大骨面红烧风味骨汤面意象图",
+      "flavorTags": ["经典骨汤", "浓郁汤鲜", "酱香经典"],
+      "textureTags": ["浓郁入味", "丰富配料"],
+      "sceneTags": ["日常一餐", "夜宵时刻"],
+      "highlightReason": "熟悉亲切的红烧骨汤香气，咸鲜适度，老少皆宜。",
+      "productDetail": {
+        "brothNote": "酱香浓郁与骨汤柔和彼此平衡。",
+        "noodleNote": "久泡依然保留柔韧弹性，咀嚼有麦香。",
+        "servingSuggestion": "加入少许葱花或卤肉片，轻松升级家常餐桌体验。",
+        "specStatus": "具体产品参数请以白象官方实物包装及渠道信息为准"
+      },
+      "available": true,
+      "officialUrl": "#official-channel-placeholder"
+    },
+    {
+      "productId": "zoujie-difang-tangmian",
+      "productName": "走街串巷 · 地域风味汤面系列",
+      "series": "走街串巷",
+      "seriesId": "zoujiechuanxiang",
+      "category": "汤面",
+      "description": "寻访大江南北街头巷尾的地方风味灵感，还原地域饮食的鲜活烟火气与独特记忆。",
+      "packagingImage": null,
+      "packagingNote": "官方授权包装素材待接入（遵循品牌规范，不使用AI重绘包装）",
+      "foodImage": "/src/assets/images/regional_noodles_feast_1797841458805.jpg",
+      "foodImageAlt": "走街串巷地域风味面食意象图",
+      "flavorTags": ["地方特色", "浓郁汤鲜", "市井烟火"],
+      "textureTags": ["丰富配料", "浓郁入味"],
+      "sceneTags": ["想吃点特别的", "日常一餐"],
+      "highlightReason": "兼具地方特色与鲜活层次，足不出户就能体验不同风土的面食风情。",
+      "productDetail": {
+        "brothNote": "以中国地域特色汤面为蓝本，风味辨识度鲜明。",
+        "noodleNote": "结合不同地方特色面型口感偏好打造。",
+        "servingSuggestion": "推荐按照地域饮食习惯佐以香醋、辣椒油或葱花。",
+        "specStatus": "该系列在售具体地方风味SKU与规格请以官方渠道为准"
+      },
+      "available": true,
+      "officialUrl": "#official-channel-placeholder"
+    },
+    {
+      "productId": "zoujie-difang-banmian",
+      "productName": "走街串巷 · 地域风味拌面系列",
+      "series": "走街串巷",
+      "seriesId": "zoujiechuanxiang",
+      "category": "拌面",
+      "description": "萃取传统街头拌面精髓，主打浓郁挂汁与层次丰富的配料口感，带来轻松新奇的一餐。",
+      "packagingImage": null,
+      "packagingNote": "官方授权包装素材待接入（遵循品牌规范，不使用AI重绘包装）",
+      "foodImage": "/src/assets/images/wheat_craft_hands_1797841460202.jpg",
+      "foodImageAlt": "匠心麦香面体风味意象图",
+      "flavorTags": ["地方特色", "酣畅辣味", "麦香筋道"],
+      "textureTags": ["筋道爽滑", "丰富配料", "清爽不腻"],
+      "sceneTags": ["工作间隙", "想吃点特别的"],
+      "highlightReason": "节奏轻快、香气突出，适合午间换口味或周末尝鲜。",
+      "productDetail": {
+        "brothNote": "拌料香气浓郁，讲究香、咸、鲜、辣的层次。",
+        "noodleNote": "面条爽利筋道，拌匀后根根分明。",
+        "servingSuggestion": "可搭配焯水豆芽或时蔬，口感更加清爽丰富。",
+        "specStatus": "该系列具体上市风味与规格请以官方最新公示为准"
+      },
+      "available": true,
+      "officialUrl": "#official-channel-placeholder"
+    }
+  ]
+}

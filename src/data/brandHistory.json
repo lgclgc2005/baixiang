@@ -1,0 +1,98 @@
+{
+  "dimensions": [
+    {
+      "key": "flavor",
+      "label": "味",
+      "title": "百味纷呈",
+      "description": "以中华多元地域味型为灵感，尊重食材本味与层次平衡。"
+    },
+    {
+      "key": "broth",
+      "label": "汤",
+      "title": "慢熬原汤",
+      "description": "注重汤底的温润度与鲜香延续感，让每一口热汤都值得细品。"
+    },
+    {
+      "key": "noodle",
+      "label": "面",
+      "title": "筋道爽滑",
+      "description": "甄选小麦原料并关注和面、压延与面体纹理，还原麦香与韧劲。"
+    },
+    {
+      "key": "topping",
+      "label": "料",
+      "title": "锁鲜真材",
+      "description": "用心挑选辅料与调味搭配，丰富一碗面的视觉与咀嚼层次。"
+    },
+    {
+      "key": "craft",
+      "label": "艺",
+      "title": "传承工艺",
+      "description": "将传统面食经验与现代食品制造规范相结合，守住稳定品质。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": "品牌创立",
+      "title": "扎根中原，开启中国面食探索",
+      "description": "白象食品自成立以来，持续深耕方便面与面食制品领域，以踏实认真的态度陪伴中国家庭的日常餐桌。",
+      "verificationNote": "具体创立年份及早期资料可在对接企业官方档案后补充完善"
+    },
+    {
+      "year": "经典延续",
+      "title": "大骨面系列深入人心",
+      "description": "聚焦中式骨汤饮食文化，推出深受消费者喜爱的骨汤风味面食，形成鲜明的产品辨识度。",
+      "verificationNote": "具体上市年份与里程碑事件待官方档案核验后更新"
+    },
+    {
+      "year": "品类焕新",
+      "title": "推出汤好喝、大辣娇等多元矩阵",
+      "description": "围绕“好汤”“热辣”与“地域特色”等当代消费需求持续创新，构建更丰富的中国面风味体系。",
+      "verificationNote": "具体节点时间请以白象官方对外披露资料为准"
+    },
+    {
+      "year": "当代愿景",
+      "title": "让世界爱上中国味",
+      "description": "立足现代中国面食品牌定位，用更当代的语言、更丰富的体验，将中国面食文化传递给更多食客。",
+      "verificationNote": "品牌愿景表达"
+    }
+  ],
+  "craftStages": [
+    {
+      "index": "01",
+      "title": "原料之源",
+      "englishTitle": "Natural Grain",
+      "summary": "甄选优质小麦，汲取阳光与土地的自然麦香。",
+      "detail": "从麦田生长到小麦研磨，原料品质始终是一碗好面的起点。我们关注小麦的粉质特征与自然香气，为面体奠定纯粹风味基础。",
+      "image": "/src/assets/images/wheat_craft_hands_1797841460202.jpg",
+      "imageAlt": "双手捧起细腻麦粉与金黄麦穗"
+    },
+    {
+      "index": "02",
+      "title": "面体之艺",
+      "englishTitle": "The Craft of Noodles",
+      "summary": "承袭传统面食揉压智慧，呈现柔韧爽滑的咀嚼感。",
+      "detail": "面条的筋道来自科学配比、充分揉醒与现代压延工艺的配合。每一根面体都力求在沸水冲泡或蒸煮后，依然保有舒展弹性与自然麦香。",
+      "image": "/src/assets/images/regional_noodles_feast_1797841458805.jpg",
+      "imageAlt": "多样面型呈现的中式面食风味"
+    },
+    {
+      "index": "03",
+      "title": "汤料之味",
+      "englishTitle": "The Art of Broth",
+      "summary": "还原中式熬汤与地域调味智慧，打造鲜明味觉层次。",
+      "detail": "从温润醇厚的骨汤、老母鸡汤风味方向，到辛香酣畅的红油辣味，汤料研发团队持续探索中式调味在日常便利场景下的平衡表达。",
+      "image": "/src/assets/images/bone_broth_noodles_1797841458191.jpg",
+      "imageAlt": "热气腾腾的醇厚骨汤面"
+    },
+    {
+      "index": "04",
+      "title": "品质之道",
+      "englishTitle": "Quality Assurance",
+      "summary": "现代洁净生产管理与多环节把关，守护每一餐的安心。",
+      "detail": "依托规范化现代食品生产环境与全流程品质管控意识，从原辅料验收到成品出厂，持续践行对食品安全的严谨承诺。",
+      "image": "/src/assets/images/modern_food_facility_1797841459600.jpg",
+      "imageAlt": "整洁现代的食品制造园区"
+    }
+  ]
+}

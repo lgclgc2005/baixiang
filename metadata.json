@@ -1,0 +1,6 @@
+{
+  "name": "白象食品 · A Taste of China",
+  "description": "白象食品官方网站改版项目：以现代东方美食美学呈现一碗中国面，融合产品探索、中国面文化、风味推荐、原料工艺与集团实力。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

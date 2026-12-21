@@ -1,0 +1,61 @@
+{
+  "regions": [
+    {
+      "id": "north",
+      "name": "北方 · 麦香与筋道",
+      "shortLabel": "北方·麦香筋道",
+      "tagline": "平原沃土，麦香沉淀的日常本色",
+      "description": "中国北方盛产优质小麦，面食文化以麦香纯正、筋道耐嚼为鲜明特征。从手擀面到宽面、拉面，讲究揉醒火候与面体本身的力量感，是一日三餐中踏实温润的底色。",
+      "characteristics": ["麦香醇正", "柔韧筋道", "面型丰富"],
+      "representativeStyles": "手擀汤面、打卤面、宽面风味等饮食传统",
+      "image": "/src/assets/images/wheat_craft_hands_1797841460202.jpg",
+      "imageAlt": "北方麦田与细腻面粉手工展示",
+      "mapX": 66,
+      "mapY": 38,
+      "relatedSeriesId": "dagumian"
+    },
+    {
+      "id": "northwest",
+      "name": "西北 · 浓郁汤鲜",
+      "shortLabel": "西北·浓郁汤鲜",
+      "tagline": "文火慢熬，厚重热汤唤醒晨光",
+      "description": "广袤的西北大地孕育了极具张力的面食与汤头文化。当地饮食偏爱以大块食材与香料长时间熬煮清透或浓郁的高汤，讲究热气腾腾的扎实口感与豪爽氛围。",
+      "characteristics": ["高汤厚重", "香料协调", "热气暖身"],
+      "representativeStyles": "清炖牛肉汤面、骨汤宽面等地域传统",
+      "image": "/src/assets/images/bone_broth_noodles_1797841458191.jpg",
+      "imageAlt": "醇厚暖心的骨汤汤面",
+      "mapX": 43,
+      "mapY": 44,
+      "relatedSeriesId": "tanghaohao"
+    },
+    {
+      "id": "sichuan",
+      "name": "四川 · 麻辣鲜香",
+      "shortLabel": "四川·麻辣鲜香",
+      "tagline": "红油辛香，市井烟火的酣畅淋漓",
+      "description": "巴蜀一带气候湿润，民间面食尤擅运用辣椒红油、花椒与丰富调味小料，营造出麻、辣、鲜、香交错的鲜活层次。一碗街头小面或干拌面，最能展现热辣生动的烟火气质。",
+      "characteristics": ["红油鲜亮", "麻辣复合", "小料丰富"],
+      "representativeStyles": "红油汤面、麻辣干拌面等巴蜀风味",
+      "image": "/src/assets/images/spicy_chili_noodles_1797841459536.jpg",
+      "imageAlt": "红油亮泽的四川风味麻辣鲜香面",
+      "mapX": 48,
+      "mapY": 64,
+      "relatedSeriesId": "dalajiao"
+    },
+    {
+      "id": "jiangnan",
+      "name": "江南 · 清鲜细腻",
+      "shortLabel": "江南·清鲜细腻",
+      "tagline": "细面清汤，温婉细腻的时令风味",
+      "description": "水乡江南的面食讲究“清、鲜、细、巧”。面条偏细滑规整，汤头追求清亮见底而不失鲜美回甘，辅以葱油、时令鲜蔬等精致浇头，处处可见饮食的温婉考究。",
+      "characteristics": ["汤清味鲜", "面细爽滑", "讲究时令"],
+      "representativeStyles": "清汤细面、葱油拌面等江南传统",
+      "image": "/src/assets/images/hero_soup_noodles_1797841457481.jpg",
+      "imageAlt": "温润细腻的清鲜中式汤面",
+      "mapX": 73,
+      "mapY": 61,
+      "relatedSeriesId": "zoujiechuanxiang"
+    }
+  ],
+  "philosophyNote": "本页面地图仅作为中华面食地域文化探索入口，呈现各地典型饮食风貌，不代表产品销售或渠道覆盖范围。"
+}
